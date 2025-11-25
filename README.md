@@ -2,8 +2,7 @@
 
 ### Data analyst avec une expérience full-stack — France
 
-- 🔭 En ce moment, je travaille sur : **Projet climat — Analyse open data (Météo-France, La Réunion)
-https://github.com/nicolasmerinian/defi-gouv-changement-climatique-la-reunion**
+- 🔭 En ce moment, je travaille sur : **Projet climat — Analyse open data (Météo-France, La Réunion)** https://github.com/nicolasmerinian/defi-gouv-climat-reunion
 
 - 🌱 En ce moment, je me forme sur : **dbt, Power BI**
 
