@@ -1,6 +1,6 @@
 # Bonjour 👋, je m'appelle Nicolas
 
-### Data analyst avec une expérience full-stack — France
+### Analytics Engineer avec une expérience de développeur full-stack — France
 
 - 🔭 En ce moment, je travaille sur :
   - **Projet climat — Analyse open data (Météo-France, La Réunion)** https://github.com/nicolasmerinian/defi-gouv-climat-reunion
