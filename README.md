@@ -2,9 +2,10 @@
 
 ### Analytics Engineer avec une expérience de développeur full-stack — France
 
-- 🔭 En ce moment, je travaille sur :
+- 🔭 Récemment, j'ai travaillé sur :
   - **Projet climat — Analyse open data (Météo-France, La Réunion)** https://github.com/nicolasmerinian/defi-gouv-climat-reunion
   - **Wildfire Simulator** https://github.com/nicolasmerinian/wildfire-simulator
+  - **Air Quality Pipeline** https://github.com/nicolasmerinian/air-quality-elt-pipeline
 
 - 👯 Je serais intéressé par : **Projets data éducatifs, visualisations, analyses open data**
 
