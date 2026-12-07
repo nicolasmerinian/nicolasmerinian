@@ -11,7 +11,7 @@
 
 - ⚡ Fun fact : **Un jour, je me suis lancé dans la data \"par curiosité\"... et nous voilà.**
 
-- 👨‍💻 Vous pouvez trouver (presque) tous mes projets ici : **[https://linktr.ee/nmerinian](https://linktr.ee/nmerinian)**
+- 👨‍💻 Linktree : **[https://linktr.ee/nmerinian](https://linktr.ee/nmerinian)**
 
 <h3 align="left">Me contacter :</h3>
 <p align="left">
